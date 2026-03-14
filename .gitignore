@@ -1,0 +1,33 @@
+# Datos descargados
+data/
+
+# Checkpoints de modelos
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Entorno virtual
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logo (incrustado en notebooks como base64)
+logo.png
+
+# Archivos temporales
+*.pyc
+*.pyo
